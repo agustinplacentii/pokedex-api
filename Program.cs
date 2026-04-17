@@ -49,15 +49,14 @@ using (var scope = app.Services.CreateScope())
 // ------------------------
 if (app.Environment.IsDevelopment())
 {
-    app.UseSwagger(); // Genera JSON de Swagger
+    app.UseSwagger();
     app.UseSwaggerUI(c =>
     {
         c.SwaggerEndpoint("/swagger/v1/swagger.json", "Pokedex API V1");
-        c.RoutePrefix = string.Empty; // Para abrir Swagger en http://localhost:5000/
+        c.RoutePrefix = string.Empty;
     });
 }
 
-app.UseHttpsRedirection();
 app.UseAuthorization();
 app.MapControllers();
 

@@ -124,3 +124,4 @@ C:\Users\agust\projects\pokemon-backend\PokedexApi\obj\Debug\net10.0\refint\Poke
 C:\Users\agust\projects\pokemon-backend\PokedexApi\obj\Debug\net10.0\PokedexApi.pdb
 C:\Users\agust\projects\pokemon-backend\PokedexApi\obj\Debug\net10.0\PokedexApi.genruntimeconfig.cache
 C:\Users\agust\projects\pokemon-backend\PokedexApi\obj\Debug\net10.0\ref\PokedexApi.dll
+C:\Users\agust\projects\pokemon-backend\PokedexApi\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
