@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PokedexApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5a8ce6fbb64534be2d411e3b45a6acb896eeee66")]
 [assembly: System.Reflection.AssemblyProductAttribute("PokedexApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PokedexApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
